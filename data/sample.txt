@@ -1,0 +1,6 @@
+Retrieval-Augmented Generation (RAG) combines information retrieval with large language models.
+Instead of relying only on model weights, a RAG pipeline splits source documents into chunks,
+converts them into dense vector embeddings using models such as all-MiniLM-L6-v2, and stores
+them in a vector database like FAISS. When a user asks a question, the top-k most relevant chunks
+are retrieved via similarity search and passed as grounded context to the LLM to generate accurate,
+source-backed answers.
